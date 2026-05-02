@@ -128,12 +128,16 @@ blockquote {
   color: var(--charcoal);
   display: inline-flex;
   font-weight: 900;
-  gap: 0.7rem;
   text-decoration: none;
 }
 
 .brand:hover {
   color: var(--brand-green);
+}
+
+.brand-logo {
+  height: auto;
+  width: 172px;
 }
 
 .brand-mark {
@@ -399,12 +403,13 @@ blockquote {
 
 .warmth-media img {
   aspect-ratio: 1;
+  background: var(--white);
   border-radius: 50% 43% 48% 45%;
   filter: grayscale(1) contrast(1.02) brightness(0.96);
   height: 100%;
   opacity: 0.96;
-  object-fit: cover;
-  object-position: 28% 16%;
+  object-fit: contain;
+  object-position: center center;
   width: 100%;
 }
 
@@ -539,9 +544,11 @@ blockquote {
 
 .proof-copy blockquote {
   color: var(--charcoal);
-  font-size: 35px;
-  font-weight: 900;
-  line-height: 1.08;
+  font-family: "Caveat", "Roboto", Arial, sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 0.98;
+  max-width: 760px;
 }
 
 .quote-person {
@@ -638,9 +645,10 @@ blockquote {
 .quote-river blockquote {
   border-top: 5px solid var(--accent-green);
   color: var(--white);
-  font-size: 25px;
-  font-weight: 900;
-  line-height: 1.18;
+  font-family: "Caveat", "Roboto", Arial, sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.02;
   padding-top: 1rem;
 }
 
@@ -870,6 +878,10 @@ button:focus-visible {
     padding: 0.85rem 1rem;
   }
 
+  .brand-logo {
+    width: 156px;
+  }
+
   .nav-links {
     justify-content: flex-start;
   }
@@ -929,7 +941,7 @@ button:focus-visible {
   }
 
   .proof-copy blockquote {
-    font-size: 27px;
+    font-size: 40px;
   }
 
   .proof-media {
@@ -937,7 +949,7 @@ button:focus-visible {
   }
 
   .quote-river blockquote {
-    font-size: 22px;
+    font-size: 30px;
   }
 
   .pricing-line article {

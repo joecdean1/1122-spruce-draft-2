@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://images.unsplash.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -29,8 +29,13 @@
 
     <header class="site-header" aria-label="Primary navigation">
       <a class="brand" href="#top" aria-label="1122 Spruce home">
-        <span class="brand-mark">1122</span>
-        <span>Spruce</span>
+        <img
+          class="brand-logo"
+          src="assets/1122-spruce-logo.svg"
+          alt="1122 Spruce. Finding your way. Design & Marketing."
+          width="220"
+          height="92"
+        >
       </a>
       <nav class="nav-links" aria-label="Site">
         <a href="#contrast">Contrast</a>
@@ -251,8 +256,14 @@
               <blockquote>
                 "An amazing mentor but also a wonderful colleague."
               </blockquote>
-              <div class="quote-person has-initials">
-                <span class="quote-initials" aria-hidden="true">EB</span>
+              <div class="quote-person has-photo">
+                <img
+                  src="assets/recommendations/eric-bush.png"
+                  alt="Eric Bush headshot"
+                  loading="lazy"
+                  width="176"
+                  height="176"
+                >
                 <p><strong>Eric Bush</strong><br>Direct report recommendation</p>
               </div>
             </div>

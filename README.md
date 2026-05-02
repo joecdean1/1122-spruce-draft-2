@@ -10,12 +10,13 @@ Local path:
 
 - Static GitHub Pages site, no build system required.
 - Theme continues the 1122 Spruce brand palette: `#006838`, `#08A54B`, `#414042`, and `#FFFFFF`.
-- Roboto is used across the site.
+- Roboto is used across the site, with Caveat used only for recommendation quote text.
 - Copy is based on the supplied Kimberly Dean bio document and visible LinkedIn recommendation excerpts.
 - Portfolio images are draft placeholders and are labeled as such in the page.
 - D2.V2 intentionally trims copy, opens up the layout, adds more art-led imagery, and reduces boxed/card-heavy sections.
 - D2.V2 uses the approved black-and-white Kimberly Dean profile photo in the warmth section.
-- D2.V2 uses supplied reviewer headshots for the available recommendations and keeps a branded green initials box where a headshot is not supplied.
+- D2.V2 uses supplied reviewer headshots for the available recommendations.
+- D2.V2 uses the supplied 1122 Spruce "Finding your way" logo direction as the main header logo.
 
 ## Commands
 
