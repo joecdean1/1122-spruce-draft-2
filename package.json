@@ -1,0 +1,10 @@
+{
+  "name": "1122-spruce-draft-2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-site.mjs",
+    "start": "python3 -m http.server 4174"
+  }
+}
