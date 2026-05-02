@@ -1,6 +1,6 @@
-# 1122 Spruce Draft 2
+# 1122 Spruce Draft 2 Rev2
 
-Draft 2 for the Kimberly Dean / 1122 Spruce LLC creative services site.
+Draft 2 Rev2 for the Kimberly Dean / 1122 Spruce LLC creative services site.
 
 Local path:
 
@@ -13,6 +13,9 @@ Local path:
 - Roboto is used across the site.
 - Copy is based on the supplied Kimberly Dean bio document and visible LinkedIn recommendation excerpts.
 - Portfolio images are draft placeholders and are labeled as such in the page.
+- D2.V2 intentionally trims copy, opens up the layout, adds more art-led imagery, and reduces boxed/card-heavy sections.
+- D2.V2 uses the approved black-and-white Kimberly Dean profile photo in the warmth section.
+- D2.V2 uses supplied reviewer headshots for the available recommendations and keeps a branded green initials box where a headshot is not supplied.
 
 ## Commands
 
