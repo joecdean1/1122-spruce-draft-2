@@ -545,9 +545,9 @@ blockquote {
 .proof-copy blockquote {
   color: var(--charcoal);
   font-family: "Caveat", "Roboto", Arial, sans-serif;
-  font-size: 48px;
-  font-weight: 700;
-  line-height: 0.98;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.02;
   max-width: 760px;
 }
 
@@ -646,9 +646,9 @@ blockquote {
   border-top: 5px solid var(--accent-green);
   color: var(--white);
   font-family: "Caveat", "Roboto", Arial, sans-serif;
-  font-size: 34px;
-  font-weight: 700;
-  line-height: 1.02;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.06;
   padding-top: 1rem;
 }
 
@@ -941,7 +941,7 @@ button:focus-visible {
   }
 
   .proof-copy blockquote {
-    font-size: 40px;
+    font-size: 38px;
   }
 
   .proof-media {
@@ -949,7 +949,7 @@ button:focus-visible {
   }
 
   .quote-river blockquote {
-    font-size: 30px;
+    font-size: 28px;
   }
 
   .pricing-line article {

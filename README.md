@@ -16,7 +16,7 @@ Local path:
 - D2.V2 intentionally trims copy, opens up the layout, adds more art-led imagery, and reduces boxed/card-heavy sections.
 - D2.V2 uses the approved black-and-white Kimberly Dean profile photo in the warmth section.
 - D2.V2 uses supplied reviewer headshots for the available recommendations.
-- D2.V2 uses the supplied 1122 Spruce "Finding your way" logo direction as the main header logo.
+- D2.V2 uses the supplied vector logo direction from the preliminary brand PDF as the main header logo.
 
 ## Commands
 
